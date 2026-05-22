@@ -14,7 +14,7 @@
 ║   ╚███╔███╔╝██║███████╗███████╗██║██║  ██║██║ ╚═╝ ██║███████║  ║
 ║    ╚══╝╚══╝ ╚═╝╚══════╝╚══════╝╚═╝╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝  ║
 ║                                                                ║
-║                 [ HUGH — FULL STACK DEVELOPER ]                ║
+║              [ HUGH — FULL STACK DEVELOPER ]                   ║
 ║                                                                ║
 ╚════════════════════════════════════════════════════════════════╝
 ```
@@ -70,10 +70,10 @@ root@williamshugh:~$ git shortlog -sn --all | head -10
 ```
 
 <!-- TOP REPOS BY COMMITS (via github-readme-stats) -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WilliamsHugh&theme=chartreuse-dark&hide_border=true&layout=compact&bg_color=0D1117&title_color=00FF41&text_color=CCCCCC&border_color=00FF41&langs_count=8" height="165"/>
+[![Top Repos](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=WilliamsHugh&theme=chartreuse-dark&hide_border=true&layout=compact&bg_color=0D1117&title_color=00FF41&text_color=CCCCCC&border_color=00FF41&langs_count=8)](https://github.com/WilliamsHugh)
 
 <!-- OVERALL GITHUB STATS -->
-<img src="https://github-readme-stats.vercel.app/api?username=WilliamsHugh&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=CCCCCC&icon_color=00FF41" height="165"/>
+[![WilliamsHugh's GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=WilliamsHugh&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=CCCCCC&icon_color=00FF41)](https://github.com/WilliamsHugh)
 
 </div>
 
@@ -87,9 +87,8 @@ root@williamshugh:~$ git shortlog -sn --all | head -10
 root@williamshugh:~$ ls -la ~/projects/ --sort=commits
 ```
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=WilliamsHugh&repo=TutorManagerProject&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=CCCCCC&icon_color=00FF41)](https://github.com/WilliamsHugh/TutorManagerProject)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=WilliamsHugh&repo=Todo-List&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=CCCCCC&icon_color=00FF41)](https://github.com/WilliamsHugh/Todo-List)
-
+[![Readme Card](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=WilliamsHugh&repo=TutorManagerProject&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=CCCCCC&icon_color=00FF41)](https://github.com/WilliamsHugh/TutorManagerProject)
+[![Readme Card](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=WilliamsHugh&repo=Todo-List&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=CCCCCC&icon_color=00FF41)](https://github.com/WilliamsHugh/Todo-List)
 
 </div>
 
@@ -158,3 +157,12 @@ root@williamshugh:~$ █
 [![Profile Views](https://komarev.com/ghpvc/?username=WilliamsHugh&color=00ff41&style=flat&label=PROFILE+VIEWS)](https://github.com/WilliamsHugh)
 
 </div>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  Setup Guide (xóa phần này sau khi deploy):               -->
+<!--  1. Tạo repo tên: WilliamsHugh/WilliamsHugh (public)      -->
+<!--  2. Thêm file README.md này vào repo đó                   -->
+<!--  3. Thay REPO_NAME_1/2 bằng repo thật của bạn            -->
+<!--  4. Tùy chỉnh badges tech stack cho phù hợp              -->
+<!--  5. Streak & Stats tự động cập nhật mỗi ngày ✅           -->
+<!-- ═══════════════════════════════════════════════════════════ -->
