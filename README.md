@@ -37,9 +37,7 @@ root@williamshugh:~$ cat profile.json
 {
   "user":     "WilliamsHugh",
   "role":     "Full Stack Developer",
-  "status":   "⚡ Currently building something awesome",
   "passion":  ["Clean Code", "Open Source", "Problem Solving"],
-  "location": "🌏 Vietnam",
   "contact":  "github.com/WilliamsHugh"
 }
 ```
