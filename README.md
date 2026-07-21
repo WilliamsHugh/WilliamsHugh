@@ -53,7 +53,7 @@ root@williamshugh:~$ git log --oneline --graph --all
 ```
 
 <!-- COMMIT STREAK -->
-[![GitHub Streak](https://streak-stats.demolab.com?user=WilliamsHugh&theme=dark&hide_border=true)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=WilliamsHugh&theme=terminal&hide_border=true&date_format=j%20M%5B%20Y%5D&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888&stroke=00FF41)](https://git.io/streak-stats)
 
 </div>
 
