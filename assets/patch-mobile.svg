@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227" height="211" viewBox="0 0 227 211" role="img" aria-labelledby="title">
+<title id="title">Patch Manager. Manage software updates across a fleet of machines.</title>
+<defs><pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#1a3b60" stroke-width="0.9" fill="none"/></pattern></defs>
+<g transform="translate(0 0)"><path d="M13 1H223V198l-12 12H1V13Z" fill="#0a203e" stroke="#34577e"/>
+<text x="16" y="127" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#f3f8ff" text-anchor="start" letter-spacing="-0.45">Patch Manager</text>
+<text x="16" y="161" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#bed6ed" text-anchor="start" letter-spacing="0">Software</text>
+<text x="16" y="185" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#bed6ed" text-anchor="start" letter-spacing="0">updates</text>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  .drawing {animation: reveal .65s 0.36s ease-out backwards}
+}
+@keyframes reveal {from {opacity:.45;transform:translateY(5px)} to {opacity:1;transform:translateY(0)}}
+</style>
+<g class="drawing"><g transform="translate(16 10) scale(.91)" stroke="#78c6ff" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="25" y="6" width="45" height="30" rx="3"/><path d="M39 21l6 6 11-12M48 36v15m-27 9v-9h54v9" />
+<g stroke="#a4c9e9"><rect x="4" y="60" width="34" height="22" rx="2"/><rect x="58" y="60" width="34" height="22" rx="2"/><path d="M21 82v6m-7 0h14M75 82v6m-7 0h14"/></g></g></g></g></svg>

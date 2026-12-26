@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227" height="211" viewBox="0 0 227 211" role="img" aria-labelledby="title">
+<title id="title">StudySpace. Track deadlines and spot timetable conflicts offline.</title>
+<defs><pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#1a3b60" stroke-width="0.9" fill="none"/></pattern></defs>
+<g transform="translate(3 0)"><path d="M13 1H223V198l-12 12H1V13Z" fill="#0a203e" stroke="#34577e"/>
+<text x="16" y="127" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#f3f8ff" text-anchor="start" letter-spacing="-0.45">StudySpace</text>
+<text x="16" y="161" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#bed6ed" text-anchor="start" letter-spacing="0">Offline study</text>
+<text x="16" y="185" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#bed6ed" text-anchor="start" letter-spacing="0">planner</text>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  .drawing {animation: reveal .65s 0.18s ease-out backwards}
+}
+@keyframes reveal {from {opacity:.45;transform:translateY(5px)} to {opacity:1;transform:translateY(0)}}
+</style>
+<g class="drawing"><g transform="translate(16 10) scale(.91)" stroke="#78c6ff" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M5 18h84M5 39h84M5 60h84M5 81h84M18 9v79M35 9v79M52 9v79M69 9v79" stroke="#497399" stroke-width="1.4"/>
+<g fill="#72bdef" stroke="none"><rect x="20" y="18" width="13" height="27" rx="2"/><rect x="37" y="45" width="13" height="27" rx="2"/><rect x="54" y="18" width="13" height="17" rx="2"/><rect x="54" y="55" width="13" height="25" rx="2"/><rect x="71" y="29" width="13" height="22" rx="2"/></g>
+<path d="M7 52h82" stroke="#dff3ff"/><circle cx="7" cy="52" r="2" fill="#dff3ff"/></g></g></g></svg>
