@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="310" viewBox="0 0 900 310" role="img" aria-labelledby="title">
-<title id="title">28 Dec 2025 – 27 Dec 2026. 884 contributions. Current streak 1 days. Best streak 71 days.</title>
+<title id="title">28 Dec 2025 – 28 Dec 2026. 884 contributions. Current streak 0 days. Best streak 71 days.</title>
 <defs><pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#1a3b60" stroke-width="0.9" fill="none"/></pattern></defs>
 <path d="M13 1H899V297l-12 12H1V13Z" fill="#0a203e" stroke="#34577e"/>
 
@@ -392,6 +392,7 @@
 <rect x="833.81" y="128.47" width="12.49" height="12.49" rx="2.6" fill="#193652"><title>2026-12-25: 0</title></rect>
 <rect x="833.81" y="143.57" width="12.49" height="12.49" rx="2.6" fill="#2987c5"><title>2026-12-26: 2</title></rect>
 <rect x="848.91" y="53.00" width="12.49" height="12.49" rx="2.6" fill="#193652"><title>2026-12-27: 0</title></rect>
+<rect x="848.91" y="68.09" width="12.49" height="12.49" rx="2.6" fill="#193652"><title>2026-12-28: 0</title></rect>
 <style>
     .hunt {display:none}
     @media (prefers-reduced-motion:no-preference) {
@@ -510,7 +511,7 @@
 
 <text x="56" y="140" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#a6c1de" text-anchor="end" letter-spacing="0">Fri</text>
 
-<text x="31" y="202" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#a6c1de" text-anchor="start" letter-spacing="0">28 Dec 2025 – 27 Dec 2026</text>
+<text x="31" y="202" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#a6c1de" text-anchor="start" letter-spacing="0">28 Dec 2025 – 28 Dec 2026</text>
 
 <text x="708" y="202" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#a6c1de" text-anchor="end" letter-spacing="0">Less</text>
 
@@ -522,7 +523,7 @@
 <text x="806" y="202" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#a6c1de" text-anchor="start" letter-spacing="0">More</text>
 
 <path d="M1 222H899M300.0 222v87M600.0 222v87" stroke="#34577e"/>
-<text x="150" y="260" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#f0f7ff" text-anchor="middle" letter-spacing="0">1 day</text>
+<text x="150" y="260" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#f0f7ff" text-anchor="middle" letter-spacing="0">0 days</text>
 
 <text x="150" y="290" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#a6c1de" text-anchor="middle" letter-spacing="0">Current streak</text>
 
