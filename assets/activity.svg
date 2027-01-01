@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="310" viewBox="0 0 900 310" role="img" aria-labelledby="title">
-<title id="title">28 Dec 2025 – 31 Dec 2026. 958 contributions. Current streak 1 days. Best streak 71 days.</title>
+<title id="title">28 Dec 2025 – 01 Jan 2027. 976 contributions. Current streak 1 days. Best streak 71 days.</title>
 <defs><pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#1a3b60" stroke-width="0.9" fill="none"/></pattern></defs>
 <path d="M13 1H899V297l-12 12H1V13Z" fill="#0a203e" stroke="#34577e"/>
 
@@ -395,7 +395,10 @@
 <rect x="848.91" y="68.09" width="12.49" height="12.49" rx="2.6" fill="#193652"><title>2026-12-28: 0</title></rect>
 <rect x="848.91" y="83.19" width="12.49" height="12.49" rx="2.6" fill="#4ea8e2"><title>2026-12-29: 6</title></rect>
 <rect x="848.91" y="98.28" width="12.49" height="12.49" rx="2.6" fill="#193652"><title>2026-12-30: 0</title></rect>
-<rect x="848.91" y="113.38" width="12.49" height="12.49" rx="2.6" fill="#2987c5"><title>2026-12-31: 2</title></rect>
+<rect x="848.91" y="113.38" width="12.49" height="12.49" rx="2.6" fill="#c6eeff"><title>2026-12-31: 20</title></rect>
+<text x="849" y="40" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#a6c1de" text-anchor="start" letter-spacing="0">Jan</text>
+
+<rect x="848.91" y="128.47" width="12.49" height="12.49" rx="2.6" fill="#193652"><title>2027-01-01: 0</title></rect>
 <style>
     .hunt {display:none}
     @media (prefers-reduced-motion:no-preference) {
@@ -404,8 +407,8 @@
       .face {animation: look 10s step-end infinite both}
       .event {animation: var(--cue) 10s linear infinite}
     }
-    @keyframes glide {0.0000%{transform:translate(-16px,48px)}2.0408%{transform:translate(16px,48px)}4.0816%{transform:translate(16px,16px)}10.2041%{transform:translate(112px,16px)}12.2449%{transform:translate(112px,48px)}19.3878%{transform:translate(224px,48px)}22.4490%{transform:translate(224px,0px)}27.5510%{transform:translate(304px,0px)}32.6531%{transform:translate(304px,80px)}35.7143%{transform:translate(352px,80px)}39.7959%{transform:translate(352px,16px)}43.8776%{transform:translate(416px,16px)}46.9388%{transform:translate(416px,64px)}52.0408%{transform:translate(496px,64px)}53.0612%{transform:translate(496px,48px)}58.1633%{transform:translate(576px,48px)}61.2245%{transform:translate(576px,0px)}65.3061%{transform:translate(640px,0px)}67.3469%{transform:translate(640px,32px)}70.4082%{transform:translate(688px,32px)}71.4286%{transform:translate(688px,16px)}74.4898%{transform:translate(736px,16px)}76.5306%{transform:translate(736px,48px)}80.6122%{transform:translate(800px,48px)}81.6327%{transform:translate(800px,32px)}84.6939%{transform:translate(848px,32px)}100%{transform:translate(848px,32px)}}
-    @keyframes look {0.0000%{transform:rotate(0deg)}2.0408%{transform:rotate(-90deg)}4.0816%{transform:rotate(0deg)}10.2041%{transform:rotate(90deg)}12.2449%{transform:rotate(0deg)}19.3878%{transform:rotate(-90deg)}22.4490%{transform:rotate(0deg)}27.5510%{transform:rotate(90deg)}32.6531%{transform:rotate(0deg)}35.7143%{transform:rotate(-90deg)}39.7959%{transform:rotate(0deg)}43.8776%{transform:rotate(90deg)}46.9388%{transform:rotate(0deg)}52.0408%{transform:rotate(-90deg)}53.0612%{transform:rotate(0deg)}58.1633%{transform:rotate(-90deg)}61.2245%{transform:rotate(0deg)}65.3061%{transform:rotate(90deg)}67.3469%{transform:rotate(0deg)}70.4082%{transform:rotate(-90deg)}71.4286%{transform:rotate(0deg)}74.4898%{transform:rotate(90deg)}76.5306%{transform:rotate(0deg)}80.6122%{transform:rotate(-90deg)}81.6327%{transform:rotate(0deg)}84.6939%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+    @keyframes glide {0.0000%{transform:translate(-16px,48px)}2.0408%{transform:translate(16px,48px)}4.0816%{transform:translate(16px,16px)}10.2041%{transform:translate(112px,16px)}12.2449%{transform:translate(112px,48px)}19.3878%{transform:translate(224px,48px)}22.4490%{transform:translate(224px,0px)}27.5510%{transform:translate(304px,0px)}32.6531%{transform:translate(304px,80px)}35.7143%{transform:translate(352px,80px)}39.7959%{transform:translate(352px,16px)}43.8776%{transform:translate(416px,16px)}46.9388%{transform:translate(416px,64px)}52.0408%{transform:translate(496px,64px)}53.0612%{transform:translate(496px,48px)}58.1633%{transform:translate(576px,48px)}61.2245%{transform:translate(576px,0px)}65.3061%{transform:translate(640px,0px)}67.3469%{transform:translate(640px,32px)}70.4082%{transform:translate(688px,32px)}71.4286%{transform:translate(688px,16px)}74.4898%{transform:translate(736px,16px)}76.5306%{transform:translate(736px,48px)}80.6122%{transform:translate(800px,48px)}81.6327%{transform:translate(800px,64px)}84.6939%{transform:translate(848px,64px)}100%{transform:translate(848px,64px)}}
+    @keyframes look {0.0000%{transform:rotate(0deg)}2.0408%{transform:rotate(-90deg)}4.0816%{transform:rotate(0deg)}10.2041%{transform:rotate(90deg)}12.2449%{transform:rotate(0deg)}19.3878%{transform:rotate(-90deg)}22.4490%{transform:rotate(0deg)}27.5510%{transform:rotate(90deg)}32.6531%{transform:rotate(0deg)}35.7143%{transform:rotate(-90deg)}39.7959%{transform:rotate(0deg)}43.8776%{transform:rotate(90deg)}46.9388%{transform:rotate(0deg)}52.0408%{transform:rotate(-90deg)}53.0612%{transform:rotate(0deg)}58.1633%{transform:rotate(-90deg)}61.2245%{transform:rotate(0deg)}65.3061%{transform:rotate(90deg)}67.3469%{transform:rotate(0deg)}70.4082%{transform:rotate(-90deg)}71.4286%{transform:rotate(0deg)}74.4898%{transform:rotate(90deg)}76.5306%{transform:rotate(0deg)}80.6122%{transform:rotate(90deg)}81.6327%{transform:rotate(0deg)}84.6939%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
     @keyframes food0 {
           0%,0.0000%{opacity:0;transform:scale(.25)}
           0.4592%,5.5102%{opacity:1;transform:scale(1)}
@@ -502,7 +505,7 @@
           <g class="event" style="--cue:food10">
             <circle r="5.4" fill="#ffb45f" stroke="#402b32" stroke-width="1.4"/>
             <circle cx="-1.4" cy="-1.5" r="1.6" fill="#fff4da"/>
-          </g></g><g transform="translate(832 32)">
+          </g></g><g transform="translate(832 64)">
           <g class="event" style="--cue:food11">
             <circle r="5.4" fill="#ffb45f" stroke="#402b32" stroke-width="1.4"/>
             <circle cx="-1.4" cy="-1.5" r="1.6" fill="#fff4da"/>
@@ -522,7 +525,7 @@
 
 <text x="56" y="140" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#a6c1de" text-anchor="end" letter-spacing="0">Fri</text>
 
-<text x="31" y="202" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#a6c1de" text-anchor="start" letter-spacing="0">28 Dec 2025 – 31 Dec 2026</text>
+<text x="31" y="202" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#a6c1de" text-anchor="start" letter-spacing="0">28 Dec 2025 – 01 Jan 2027</text>
 
 <text x="708" y="202" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#a6c1de" text-anchor="end" letter-spacing="0">Less</text>
 
@@ -542,7 +545,7 @@
 
 <text x="450" y="290" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#a6c1de" text-anchor="middle" letter-spacing="0">Best streak</text>
 
-<text x="750" y="260" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#f0f7ff" text-anchor="middle" letter-spacing="0">958</text>
+<text x="750" y="260" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#f0f7ff" text-anchor="middle" letter-spacing="0">976</text>
 
 <text x="750" y="290" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#a6c1de" text-anchor="middle" letter-spacing="0">Contributions</text>
 </svg>
